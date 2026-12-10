@@ -171,7 +171,7 @@ type ddZappedLogger struct {
 }
 
 func (d ddZappedLogger) Log(msg string) {
-	d.Logger.Info(context.Background(), msg)
+	d.Info(context.Background(), msg)
 }
 
 type unixRoundTripper struct {

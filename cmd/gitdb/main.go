@@ -232,7 +232,7 @@ func setupDebugServer(l *log.Logger, listenAddr string, obj interface{}) (func()
 		return nil, fmt.Errorf("unable to listen to %s: %w", listenAddr, err)
 	}
 	go func() {
-		serveErr := ret.Server.Serve(ln)
+		serveErr := ret.Serve(ln)
 		if serveErr != http.ErrServerClosed {
 			l.IfErr(serveErr).Error(context.Background(), "debug server existed")
 		}

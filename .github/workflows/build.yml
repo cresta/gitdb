@@ -81,9 +81,9 @@ jobs:
           cache-dependency-path: go.sum
           cache: true
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v4
+        uses: golangci/golangci-lint-action@v9
         with:
-          version: latest
+          version: v2.16.0
   hadolint:
     name: hadolint
     runs-on: ubuntu-latest
